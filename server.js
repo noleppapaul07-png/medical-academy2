@@ -120,8 +120,8 @@ app.use((err, _req, res, _next) => {
 
 // ── Start ─────────────────────────────────────────────────────────────────────
 initDB();
-const server = app.listen(PORT, '127.0.0.1', () => {
-  console.log(`[Medical Academy Hub] http://127.0.0.1:${PORT}`);
+const server = app.listen(PORT, '0.0.0.0', () => {
+  console.log(`[Medical Academy Hub] Server läuft auf Port ${PORT}`);
 });
 
 process.on('SIGTERM', () => server.close(() => process.exit(0)));
